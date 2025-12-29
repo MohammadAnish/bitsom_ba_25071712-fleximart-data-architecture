@@ -1,0 +1,28 @@
+DATA QUALITY REPORT
+Generated: 2025-12-27 21:11:18
+
+CUSTOMERS:
+- Records processed: 26
+- Duplicates removed: 1
+- Missing values handled: 5
+- Records loaded successfully: 20
+
+PRODUCTS:
+- Records processed: 20
+- Duplicates removed: 0
+- Missing values handled: 3
+- Records loaded successfully: 17
+
+SALES:
+- Records processed: 41
+- Duplicates removed: 1
+- Missing values handled: 5
+- Records loaded successfully: 25
+
+TRANSFORMATIONS APPLIED:
+- Phone numbers standardized to +91-XXXXXXXXXX format
+- Category names standardized to Title Case
+- Date formats standardized to YYYY-MM-DD
+- Missing stock quantities filled with 0
+- Removed duplicate records
+- Removed records with missing emails/prices/IDs
